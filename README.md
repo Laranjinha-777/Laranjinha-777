@@ -52,10 +52,9 @@ const hunter = {
 |---|---|
 | 🗡️ **Linguagens** | JavaScript, TypeScript, SQL, HTML, CSS, Python |
 | 🎨 **Frontend** | React, Vite, Zustand, Canvas 2D, CSS puro |
-| 🏛️ **Backend e Banco** | Supabase (PostgreSQL, Auth, Storage, Edge Functions), Row Level Security, gatilhos e funções SQL, pg_cron, Node.js, Vercel Functions |
+| 🏛️ **Backend e Banco** | Supabase (PostgreSQL, Auth, Storage, Edge Functions), Row Level Security, gatilhos e funções SQL, Node.js, Vercel Functions |
 | 🔗 **Integrações** | Webhooks (Ko-fi), players do YouTube e SoundCloud, Google AdSense, Open Graph |
-| 🧠 **Conceitos** | Segurança de dados, migrações de banco, algoritmo A\*, IA de jogos, simulação em tempo real |
-| 🚀 **Deploy e Versionamento** | Git, GitHub, Vercel (deploy contínuo) |
+| 🚀 **Deploy e Versionamento** | Git, GitHub, Vercel |
 
 </details>
 
