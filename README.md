@@ -108,7 +108,7 @@ const hunter = {
 
 <p align="center">
   <a href="mailto:luismonteiro1707@gmail.com"><img src="https://img.shields.io/badge/Gmail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=b22222" /></a>
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=b22222" /></a>
+  <a href="https://www.linkedin.com/in/luis-fernando-154844357/"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=b22222" /></a>
   <a href="https://github.com/Laranjinha-777"><img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=b22222" /></a>
 </p>
 
