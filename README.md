@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Laranjinha-777">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3500&pause=1200&color=B22222&center=true&vCenter=true&width=600&lines=Front-End+acess%C3%ADvel+e+prazeroso+de+usar." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3500&pause=1200&color=B22222&center=true&vCenter=true&width=820&lines=Front-End+acess%C3%ADvel+e+prazeroso+de+usar." alt="Typing SVG" />
   </a>
 </p>
 
