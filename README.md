@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Laranjinha-777">
-    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3500&pause=1200&color=B22222&center=true&vCenter=true&width=600&lines=A+ca%C3%A7ada+come%C3%A7ou...;Fear+the+Old+Blood.;Front-End+acess%C3%ADvel+e+prazeroso+de+usar." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3500&pause=1200&color=B22222&center=true&vCenter=true&width=600&lines=Front-End+acess%C3%ADvel+e+prazeroso+de+usar." alt="Typing SVG" />
   </a>
 </p>
 
@@ -38,7 +38,7 @@ const hunter = {
 
 ---
 
-## ⚔️ Arsenal do Caçador
+## 🛠️ Ferramentas usadas
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,python,react,vite,nodejs,supabase,postgres,vercel,git,github,vscode&theme=dark&perline=7" />
@@ -61,7 +61,7 @@ const hunter = {
 
 ---
 
-## 🕯️ Caçadas Concluídas
+## 📂 Projetos
 
 ### 🖼️ [ArtRoom](https://artroom.com.br) — Galeria de arte online
 <sub>Set/2026 – Nov/2026 · React · Vite · Supabase · Vercel</sub>
@@ -91,7 +91,7 @@ const hunter = {
 
 ---
 
-## 📊 Ecos de Sangue
+## 📊 Estatísticas
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Laranjinha-777&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=d4af37&icon_color=b22222&text_color=c9c9c9" />
@@ -104,15 +104,13 @@ const hunter = {
 
 ---
 
-## 🔔 Toque o Sino
+## 📫 Contato
 
 <p align="center">
   <a href="mailto:luismonteiro1707@gmail.com"><img src="https://img.shields.io/badge/Gmail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=b22222" /></a>
   <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=b22222" /></a>
   <a href="https://github.com/Laranjinha-777"><img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=b22222" /></a>
 </p>
-
-<p align="center"><i>"Uma caçada de cada vez — um commit de cada vez."</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:8b0000,50:3b0000,100:0a0a0a&section=footer" width="100%" />
