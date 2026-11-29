@@ -24,7 +24,7 @@
 Oi! Meu nome é **Luis Fernando** e sou graduando de **Engenharia de Software** pela **Univille**, atualmente no quinto semestre. Gosto bastante de trabalhar com o **Front-End**, construindo um conteúdo mais acessível e prazeroso de se usar.
 
 ```js
-const hunter = {
+const sobre = {
   nome: "Luis Fernando dos Santos Monteiro",
   local: "Joinville - SC",
   formacao: "Bacharelado em Engenharia de Software — Univille (2025 – atual)",
